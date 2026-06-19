@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: loan-form-app
+    name: PM Suryaghar Appraisal Studio
     env: static
     buildCommand: npm run build
     staticPublishPath: ./dist
